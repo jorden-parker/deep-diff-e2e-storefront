@@ -1,0 +1,21 @@
+{
+  "name": "northwind-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vite + React demo storefront with client-side fetch/axios API calls — a Deep Diff end-to-end target.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.3"
+  }
+}
